@@ -1,0 +1,697 @@
+{
+    "_allocate_inputs": 4,
+    "_allocate_outputs": 4,
+    "cli_parameters": "analyze --target stm32h7 --name network -m C:/Users/82104/Desktop/quantized_model.tflite --compression none --verbosity 1 --allocate-inputs --allocate-outputs --workspace C:/Users/82104/AppData/Local/Temp/mxAI_workspace4115921921724002609951599884099902 --output C:/Users/82104/.stm32cubemx/network_output",
+    "cli_version": {
+        "extra": "19802",
+        "major": 9,
+        "micro": 0,
+        "minor": 0
+    },
+    "cli_version_str": "9.0.0-19802",
+    "code_size": 0,
+    "compression": [],
+    "date_time": "Tue Jul 16 16:14:44 2024",
+    "error": 0,
+    "error_str": [],
+    "exec_cmd": "analyze",
+    "exec_duration": 0.0,
+    "hash": "0x577859f79753cbc871c1ab4aff6ee465",
+    "inputs": [
+        "serving_default_image_input0"
+    ],
+    "layers": [
+        {
+            "c_id": [
+                0
+            ],
+            "extras": {
+                "n_macc": 0,
+                "n_params": 0,
+                "psize": 0,
+                "rom_output": {
+                    "c_size": 786432,
+                    "fmt": {
+                        "format": "float"
+                    },
+                    "shape": [
+                        256,
+                        3,
+                        256
+                    ]
+                },
+                "rom_size": 0
+            },
+            "id": 0,
+            "inputs": [],
+            "name": "serving_default_image_input0",
+            "original": "",
+            "type": "Input"
+        },
+        {
+            "c_id": [],
+            "extras": {
+                "n_macc": 393216,
+                "n_params": 0,
+                "psize": 0,
+                "rom_output": {
+                    "c_size": 196609,
+                    "fmt": {
+                        "format": "s8"
+                    },
+                    "shape": [
+                        256,
+                        3,
+                        256
+                    ]
+                },
+                "rom_size": 0
+            },
+            "id": 0,
+            "inputs": [
+                "serving_default_image_input0"
+            ],
+            "name": "conversion_0",
+            "original": "QUANTIZE",
+            "type": "Conversion"
+        },
+        {
+            "c_id": [],
+            "extras": {
+                "n_macc": 28311568,
+                "n_params": 448,
+                "psize": 496,
+                "rom_output": {
+                    "c_size": 262144,
+                    "fmt": {
+                        "format": "s8"
+                    },
+                    "shape": [
+                        128,
+                        16,
+                        128
+                    ]
+                },
+                "rom_size": 0
+            },
+            "id": 1,
+            "inputs": [
+                "conversion_0"
+            ],
+            "name": "conv2d_1",
+            "original": "CONV_2D",
+            "type": "Conv2D"
+        },
+        {
+            "c_id": [],
+            "extras": {
+                "n_macc": 1048576,
+                "n_params": 0,
+                "psize": 0,
+                "rom_size": 0
+            },
+            "id": 2,
+            "inputs": [
+                "conv2d_1"
+            ],
+            "name": "nl_2",
+            "original": "LEAKY_RELU",
+            "type": "Nonlinearity"
+        },
+        {
+            "c_id": [
+                1
+            ],
+            "extras": {
+                "n_macc": 1048576,
+                "n_params": 0,
+                "psize": 0,
+                "rom_size": 496
+            },
+            "id": 3,
+            "inputs": [
+                "nl_2"
+            ],
+            "name": "pool_3",
+            "original": "MAX_POOL_2D",
+            "type": "Pool"
+        },
+        {
+            "c_id": [
+                2
+            ],
+            "extras": {
+                "n_macc": 75497504,
+                "n_params": 4640,
+                "psize": 4736,
+                "rom_output": {
+                    "c_size": 131072,
+                    "fmt": {
+                        "format": "s8"
+                    },
+                    "shape": [
+                        64,
+                        32,
+                        64
+                    ]
+                },
+                "rom_size": 0
+            },
+            "id": 4,
+            "inputs": [
+                "pool_3"
+            ],
+            "name": "conv2d_4",
+            "original": "CONV_2D",
+            "type": "Conv2D"
+        },
+        {
+            "c_id": [],
+            "extras": {
+                "n_macc": 524288,
+                "n_params": 0,
+                "psize": 0,
+                "rom_size": 0
+            },
+            "id": 5,
+            "inputs": [
+                "conv2d_4"
+            ],
+            "name": "nl_5",
+            "original": "LEAKY_RELU",
+            "type": "Nonlinearity"
+        },
+        {
+            "c_id": [
+                3
+            ],
+            "extras": {
+                "n_macc": 524288,
+                "n_params": 0,
+                "psize": 0,
+                "rom_size": 4736
+            },
+            "id": 6,
+            "inputs": [
+                "nl_5"
+            ],
+            "name": "pool_6",
+            "original": "MAX_POOL_2D",
+            "type": "Pool"
+        },
+        {
+            "c_id": [
+                4
+            ],
+            "extras": {
+                "n_macc": 75497536,
+                "n_params": 18496,
+                "psize": 18688,
+                "rom_output": {
+                    "c_size": 65536,
+                    "fmt": {
+                        "format": "s8"
+                    },
+                    "shape": [
+                        32,
+                        64,
+                        32
+                    ]
+                },
+                "rom_size": 0
+            },
+            "id": 7,
+            "inputs": [
+                "pool_6"
+            ],
+            "name": "conv2d_7",
+            "original": "CONV_2D",
+            "type": "Conv2D"
+        },
+        {
+            "c_id": [],
+            "extras": {
+                "n_macc": 262144,
+                "n_params": 0,
+                "psize": 0,
+                "rom_size": 0
+            },
+            "id": 8,
+            "inputs": [
+                "conv2d_7"
+            ],
+            "name": "nl_8",
+            "original": "LEAKY_RELU",
+            "type": "Nonlinearity"
+        },
+        {
+            "c_id": [
+                5
+            ],
+            "extras": {
+                "n_macc": 262144,
+                "n_params": 0,
+                "psize": 0,
+                "rom_size": 18688
+            },
+            "id": 9,
+            "inputs": [
+                "nl_8"
+            ],
+            "name": "pool_9",
+            "original": "MAX_POOL_2D",
+            "type": "Pool"
+        },
+        {
+            "c_id": [
+                6
+            ],
+            "extras": {
+                "n_macc": 75497600,
+                "n_params": 73856,
+                "psize": 74240,
+                "rom_output": {
+                    "c_size": 32768,
+                    "fmt": {
+                        "format": "s8"
+                    },
+                    "shape": [
+                        16,
+                        128,
+                        16
+                    ]
+                },
+                "rom_size": 0
+            },
+            "id": 10,
+            "inputs": [
+                "pool_9"
+            ],
+            "name": "conv2d_10",
+            "original": "CONV_2D",
+            "type": "Conv2D"
+        },
+        {
+            "c_id": [],
+            "extras": {
+                "n_macc": 131072,
+                "n_params": 0,
+                "psize": 0,
+                "rom_size": 0
+            },
+            "id": 11,
+            "inputs": [
+                "conv2d_10"
+            ],
+            "name": "nl_11",
+            "original": "LEAKY_RELU",
+            "type": "Nonlinearity"
+        },
+        {
+            "c_id": [
+                7
+            ],
+            "extras": {
+                "n_macc": 131072,
+                "n_params": 0,
+                "psize": 0,
+                "rom_size": 74240
+            },
+            "id": 12,
+            "inputs": [
+                "nl_11"
+            ],
+            "name": "pool_12",
+            "original": "MAX_POOL_2D",
+            "type": "Pool"
+        },
+        {
+            "c_id": [
+                8
+            ],
+            "extras": {
+                "n_macc": 75497728,
+                "n_params": 295168,
+                "psize": 295936,
+                "rom_output": {
+                    "c_size": 16384,
+                    "fmt": {
+                        "format": "s8"
+                    },
+                    "shape": [
+                        8,
+                        256,
+                        8
+                    ]
+                },
+                "rom_size": 0
+            },
+            "id": 13,
+            "inputs": [
+                "pool_12"
+            ],
+            "name": "conv2d_13",
+            "original": "CONV_2D",
+            "type": "Conv2D"
+        },
+        {
+            "c_id": [],
+            "extras": {
+                "n_macc": 65536,
+                "n_params": 0,
+                "psize": 0,
+                "rom_size": 0
+            },
+            "id": 14,
+            "inputs": [
+                "conv2d_13"
+            ],
+            "name": "nl_14",
+            "original": "LEAKY_RELU",
+            "type": "Nonlinearity"
+        },
+        {
+            "c_id": [
+                9
+            ],
+            "extras": {
+                "n_macc": 65536,
+                "n_params": 0,
+                "psize": 0,
+                "rom_size": 295936
+            },
+            "id": 15,
+            "inputs": [
+                "nl_14"
+            ],
+            "name": "pool_15",
+            "original": "MAX_POOL_2D",
+            "type": "Pool"
+        },
+        {
+            "c_id": [
+                10,
+                11
+            ],
+            "extras": {
+                "n_macc": 75497984,
+                "n_params": 1180160,
+                "psize": 1181696,
+                "rom_output": {
+                    "c_size": 32768,
+                    "fmt": {
+                        "format": "s8"
+                    },
+                    "shape": [
+                        8,
+                        512,
+                        8
+                    ]
+                },
+                "rom_size": 1181696
+            },
+            "id": 16,
+            "inputs": [
+                "pool_15"
+            ],
+            "name": "conv2d_16",
+            "original": "CONV_2D",
+            "type": "Conv2D"
+        },
+        {
+            "c_id": [
+                12
+            ],
+            "extras": {
+                "n_macc": 32768,
+                "n_params": 0,
+                "psize": 0,
+                "rom_output": {
+                    "c_size": 32768,
+                    "fmt": {
+                        "format": "s8"
+                    },
+                    "shape": [
+                        8,
+                        512,
+                        8
+                    ]
+                },
+                "rom_size": 0
+            },
+            "id": 17,
+            "inputs": [
+                "conv2d_16"
+            ],
+            "name": "nl_17",
+            "original": "LEAKY_RELU",
+            "type": "Nonlinearity"
+        },
+        {
+            "c_id": [
+                13
+            ],
+            "extras": {
+                "n_macc": 131072,
+                "n_params": 0,
+                "psize": 0,
+                "rom_output": {
+                    "c_size": 32768,
+                    "fmt": {
+                        "format": "s8"
+                    },
+                    "shape": [
+                        8,
+                        512,
+                        8
+                    ]
+                },
+                "rom_size": 0
+            },
+            "id": 18,
+            "inputs": [
+                "nl_17"
+            ],
+            "name": "pool_18",
+            "original": "MAX_POOL_2D",
+            "type": "Pool"
+        },
+        {
+            "c_id": [
+                14,
+                15
+            ],
+            "extras": {
+                "n_macc": 301990912,
+                "n_params": 4719616,
+                "psize": 4722688,
+                "rom_output": {
+                    "c_size": 65536,
+                    "fmt": {
+                        "format": "s8"
+                    },
+                    "shape": [
+                        8,
+                        1024,
+                        8
+                    ]
+                },
+                "rom_size": 4722688
+            },
+            "id": 19,
+            "inputs": [
+                "pool_18"
+            ],
+            "name": "conv2d_19",
+            "original": "CONV_2D",
+            "type": "Conv2D"
+        },
+        {
+            "c_id": [
+                16
+            ],
+            "extras": {
+                "n_macc": 65536,
+                "n_params": 0,
+                "psize": 0,
+                "rom_output": {
+                    "c_size": 65536,
+                    "fmt": {
+                        "format": "s8"
+                    },
+                    "shape": [
+                        8,
+                        1024,
+                        8
+                    ]
+                },
+                "rom_size": 0
+            },
+            "id": 20,
+            "inputs": [
+                "conv2d_19"
+            ],
+            "name": "nl_20",
+            "original": "LEAKY_RELU",
+            "type": "Nonlinearity"
+        },
+        {
+            "c_id": [
+                17,
+                18
+            ],
+            "extras": {
+                "n_macc": 301990400,
+                "n_params": 4719104,
+                "psize": 4720640,
+                "rom_output": {
+                    "c_size": 32768,
+                    "fmt": {
+                        "format": "s8"
+                    },
+                    "shape": [
+                        8,
+                        512,
+                        8
+                    ]
+                },
+                "rom_size": 4720640
+            },
+            "id": 21,
+            "inputs": [
+                "nl_20"
+            ],
+            "name": "conv2d_21",
+            "original": "CONV_2D",
+            "type": "Conv2D"
+        },
+        {
+            "c_id": [
+                19
+            ],
+            "extras": {
+                "n_macc": 32768,
+                "n_params": 0,
+                "psize": 0,
+                "rom_output": {
+                    "c_size": 32768,
+                    "fmt": {
+                        "format": "s8"
+                    },
+                    "shape": [
+                        8,
+                        512,
+                        8
+                    ]
+                },
+                "rom_size": 0
+            },
+            "id": 22,
+            "inputs": [
+                "conv2d_21"
+            ],
+            "name": "nl_22",
+            "original": "LEAKY_RELU",
+            "type": "Nonlinearity"
+        },
+        {
+            "c_id": [
+                20
+            ],
+            "extras": {
+                "n_macc": 983070,
+                "n_params": 15390,
+                "psize": 15480,
+                "rom_output": {
+                    "c_size": 1920,
+                    "fmt": {
+                        "format": "s8"
+                    },
+                    "shape": [
+                        8,
+                        30,
+                        8
+                    ]
+                },
+                "rom_size": 15480
+            },
+            "id": 23,
+            "inputs": [
+                "nl_22"
+            ],
+            "name": "conv2d_23",
+            "original": "CONV_2D",
+            "type": "Conv2D"
+        },
+        {
+            "c_id": [
+                21
+            ],
+            "extras": {
+                "n_macc": 3840,
+                "n_params": 0,
+                "psize": 0,
+                "rom_output": {
+                    "c_size": 1920,
+                    "fmt": {
+                        "format": "u8"
+                    },
+                    "shape": [
+                        8,
+                        30,
+                        8
+                    ]
+                },
+                "rom_size": 0
+            },
+            "id": 24,
+            "inputs": [
+                "conv2d_23"
+            ],
+            "name": "conversion_24",
+            "original": "QUANTIZE",
+            "type": "Conversion"
+        }
+    ],
+    "model_files": [
+        "C:\\Users\\82104\\Desktop\\quantized_model.tflite"
+    ],
+    "model_n_params": 11026878,
+    "model_name": "quantized_model",
+    "model_size": 11034600,
+    "model_type": "tflite",
+    "name": "network",
+    "outputs": [
+        "conversion_24"
+    ],
+    "ram_io_size": [
+        0,
+        0
+    ],
+    "ram_size": 786432,
+    "report_version": 1.1,
+    "rom_cfact": 1.0,
+    "rom_heap_inspector": 2048,
+    "rom_inputs": [
+        {
+            "c_size": 786432,
+            "c_type": "float",
+            "name": "serving_default_image_input0"
+        }
+    ],
+    "rom_n_macc": 1015486734,
+    "rom_outputs": [
+        {
+            "c_size": 1920,
+            "c_type": "u8",
+            "name": "conversion_24"
+        }
+    ],
+    "rom_size": 11034600,
+    "strategy": "",
+    "tools_api_version": "9.0.0-19802",
+    "tools_version": "9.0.0-19802",
+    "val_error": -1.0,
+    "val_error_desc": "None (None) #-1",
+    "val_metrics": []
+}

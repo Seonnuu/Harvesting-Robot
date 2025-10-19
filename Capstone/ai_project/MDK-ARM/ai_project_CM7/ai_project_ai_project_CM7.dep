@@ -1,0 +1,1345 @@
+Dependencies for Project 'ai_project', Target 'ai_project_CM7': (DO NOT MODIFY !)
+CompilerVersion: 6190000::V6.19::ARMCLANG
+F (startup_stm32h747xx_CM7.s)(0x66961E54)(--target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -masm=auto  -Wa,armasm,--diag_suppress=A1950W -c-gdwarf-4 -Wa,armasm,--pd,"__EVAL SETA 1"-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-Wa,armasm,--pd,"__UVISION_VERSION SETA 538" -Wa,armasm,--pd,"_RTE_ SETA 1" -Wa,armasm,--pd,"CORE_CM7 SETA 1" -Wa,armasm,--pd,"STM32H747xx SETA 1" -Wa,armasm,--pd,"_RTE_ SETA 1"-o ai_project_cm7/startup_stm32h747xx_cm7.o)
+F (startup_stm32h747xx_CM4.s)(0x66961E54)()
+F (../Middlewares/ST/AI/Lib/NetworkRuntime900_CM7_Keil.lib)(0x66960370)()
+F (../CM7/X-CUBE-AI/App/network.c)(0x66961E45)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/network.o -MD)
+I (..\CM7\X-CUBE-AI\App\network.h)(0x66961E45)
+I (..\CM7\X-CUBE-AI\App\network_config.h)(0x66961E45)
+I (..\Middlewares\ST\AI\Inc\ai_platform.h)(0x66960370)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\inttypes.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdbool.h)(0x63883AF8)
+I (..\CM7\X-CUBE-AI\App\network_data.h)(0x66961E45)
+I (..\CM7\X-CUBE-AI\App\network_data_params.h)(0x66961E45)
+I (..\Middlewares\ST\AI\Inc\ai_platform_interface.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\datatypes_network.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\ai_datatypes.h)(0x66960370)
+I (C:\Keil_v5\ARM\ARMCLANG\include\string.h)(0x63883AF8)
+I (..\Middlewares\ST\AI\Inc\ai_datatypes_defines.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\core_assert.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\ai_datatypes_format.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\formats_list.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\stai.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\ai_math_helpers.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\ai_lite_math_helpers.h)(0x66960370)
+I (C:\Keil_v5\ARM\ARMCLANG\include\math.h)(0x63883AF8)
+I (..\Middlewares\ST\AI\Inc\core_common.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\core_datatypes.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\core_convert.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\layers.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\layers_common.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\ai_common_config.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\layers_list.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\layers_conv2d.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\layers_nl.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\lite_internal_apis.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\ai_lite_interface.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\ai_lite.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\lite_nl_list.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\layers_pool.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\lite_maxpool_dqnn.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\lite_pool_f32.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\layers_custom.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\layers_dense.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\layers_formats_converters.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\layers_generic.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\layers_lite_graph.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\layers_norm.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\layers_pad_dqnn.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\layers_pad_generic.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\layers_rnn.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\layers_sm.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\layers_ml.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\layers_ml_iforest.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\layers_ml_svc.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\layers_ml_linearclassifier.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\layers_ml_treeensembleclassifier.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\layers_ml_treeensembleregressor.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\layers_ml_svmregressor.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\layers_conv2d_dqnn.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\layers_dense_dqnn.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\layers_pool_dqnn.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\layers_generic_dqnn.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\layers_upsample_generic.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\layers_upsample.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\layers_resize.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\layers_argminmax.h)(0x66960370)
+F (../CM7/X-CUBE-AI/App/network_data.c)(0x66961E45)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/network_data.o -MD)
+I (..\CM7\X-CUBE-AI\App\network_data.h)(0x66961E45)
+I (..\CM7\X-CUBE-AI\App\network_config.h)(0x66961E45)
+I (..\CM7\X-CUBE-AI\App\network_data_params.h)(0x66961E45)
+I (..\Middlewares\ST\AI\Inc\ai_platform.h)(0x66960370)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\inttypes.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdbool.h)(0x63883AF8)
+I (..\Middlewares\ST\AI\Inc\ai_platform_interface.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\datatypes_network.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\ai_datatypes.h)(0x66960370)
+I (C:\Keil_v5\ARM\ARMCLANG\include\string.h)(0x63883AF8)
+I (..\Middlewares\ST\AI\Inc\ai_datatypes_defines.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\core_assert.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\ai_datatypes_format.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\formats_list.h)(0x66960370)
+I (..\Middlewares\ST\AI\Inc\stai.h)(0x66960370)
+F (../CM7/X-CUBE-AI/App/network_data_params.c)(0x66961E4D)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/network_data_params.o -MD)
+I (..\CM7\X-CUBE-AI\App\network_data_params.h)(0x66961E45)
+I (..\Middlewares\ST\AI\Inc\ai_platform.h)(0x66960370)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\inttypes.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdbool.h)(0x63883AF8)
+F (../CM7/Core/Src/main.c)(0x66961E37)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/main.o -MD)
+I (..\CM7\Core\Inc\main.h)(0x66961E37)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x66961AEF)
+I (..\CM7\Core\Inc\stm32h7xx_hal_conf.h)(0x66961E54)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_def.h)(0x66961AEF)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h747xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Include\core_cm7.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\mpu_armv7.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\system_stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x66961AEF)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\math.h)(0x63883AF8)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_mdma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_exti.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_cortex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_hsem.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_qspi.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_sdram.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_ll_fmc.h)(0x66961AEF)
+F (../CM7/Core/Src/stm32h7xx_it.c)(0x66961E37)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/stm32h7xx_it.o -MD)
+I (..\CM7\Core\Inc\main.h)(0x66961E37)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x66961AEF)
+I (..\CM7\Core\Inc\stm32h7xx_hal_conf.h)(0x66961E54)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_def.h)(0x66961AEF)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h747xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Include\core_cm7.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\mpu_armv7.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\system_stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x66961AEF)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\math.h)(0x63883AF8)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_mdma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_exti.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_cortex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_hsem.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_qspi.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_sdram.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_ll_fmc.h)(0x66961AEF)
+I (..\CM7\Core\Inc\stm32h7xx_it.h)(0x66961E37)
+F (../CM7/Core/Src/stm32h7xx_hal_msp.c)(0x66961E37)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/stm32h7xx_hal_msp.o -MD)
+I (..\CM7\Core\Inc\main.h)(0x66961E37)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x66961AEF)
+I (..\CM7\Core\Inc\stm32h7xx_hal_conf.h)(0x66961E54)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_def.h)(0x66961AEF)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h747xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Include\core_cm7.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\mpu_armv7.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\system_stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x66961AEF)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\math.h)(0x63883AF8)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_mdma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_exti.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_cortex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_hsem.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_qspi.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_sdram.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_ll_fmc.h)(0x66961AEF)
+F (../CM4/Core/Src/main.c)(0x66961E3E)()
+F (../CM4/Core/Src/stm32h7xx_it.c)(0x66961E3D)()
+F (../CM4/Core/Src/stm32h7xx_hal_msp.c)(0x66961E3E)()
+F (../CM7/X-CUBE-AI/App/network_generate_report.txt)(0x66961E46)()
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_qspi.c)(0x66961AEF)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/stm32h7xx_hal_qspi.o -MD)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x66961AEF)
+I (..\CM7\Core\Inc\stm32h7xx_hal_conf.h)(0x66961E54)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_def.h)(0x66961AEF)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h747xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Include\core_cm7.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\mpu_armv7.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\system_stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x66961AEF)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\math.h)(0x63883AF8)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_mdma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_exti.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_cortex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_hsem.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_qspi.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_sdram.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_ll_fmc.h)(0x66961AEF)
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_sdram.c)(0x66961AEF)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/stm32h7xx_hal_sdram.o -MD)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x66961AEF)
+I (..\CM7\Core\Inc\stm32h7xx_hal_conf.h)(0x66961E54)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_def.h)(0x66961AEF)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h747xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Include\core_cm7.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\mpu_armv7.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\system_stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x66961AEF)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\math.h)(0x63883AF8)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_mdma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_exti.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_cortex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_hsem.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_qspi.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_sdram.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_ll_fmc.h)(0x66961AEF)
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_ll_fmc.c)(0x66961AEF)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/stm32h7xx_ll_fmc.o -MD)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x66961AEF)
+I (..\CM7\Core\Inc\stm32h7xx_hal_conf.h)(0x66961E54)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_def.h)(0x66961AEF)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h747xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Include\core_cm7.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\mpu_armv7.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\system_stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x66961AEF)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\math.h)(0x63883AF8)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_mdma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_exti.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_cortex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_hsem.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_qspi.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_sdram.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_ll_fmc.h)(0x66961AEF)
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_cortex.c)(0x66961AEF)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/stm32h7xx_hal_cortex.o -MD)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x66961AEF)
+I (..\CM7\Core\Inc\stm32h7xx_hal_conf.h)(0x66961E54)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_def.h)(0x66961AEF)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h747xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Include\core_cm7.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\mpu_armv7.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\system_stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x66961AEF)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\math.h)(0x63883AF8)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_mdma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_exti.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_cortex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_hsem.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_qspi.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_sdram.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_ll_fmc.h)(0x66961AEF)
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_crc.c)(0x66961AEF)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/stm32h7xx_hal_crc.o -MD)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x66961AEF)
+I (..\CM7\Core\Inc\stm32h7xx_hal_conf.h)(0x66961E54)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_def.h)(0x66961AEF)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h747xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Include\core_cm7.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\mpu_armv7.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\system_stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x66961AEF)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\math.h)(0x63883AF8)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_mdma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_exti.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_cortex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_hsem.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_qspi.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_sdram.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_ll_fmc.h)(0x66961AEF)
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_crc_ex.c)(0x66961AEF)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/stm32h7xx_hal_crc_ex.o -MD)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x66961AEF)
+I (..\CM7\Core\Inc\stm32h7xx_hal_conf.h)(0x66961E54)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_def.h)(0x66961AEF)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h747xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Include\core_cm7.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\mpu_armv7.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\system_stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x66961AEF)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\math.h)(0x63883AF8)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_mdma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_exti.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_cortex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_hsem.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_qspi.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_sdram.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_ll_fmc.h)(0x66961AEF)
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_rcc.c)(0x66961AEF)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/stm32h7xx_hal_rcc.o -MD)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x66961AEF)
+I (..\CM7\Core\Inc\stm32h7xx_hal_conf.h)(0x66961E54)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_def.h)(0x66961AEF)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h747xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Include\core_cm7.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\mpu_armv7.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\system_stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x66961AEF)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\math.h)(0x63883AF8)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_mdma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_exti.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_cortex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_hsem.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_qspi.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_sdram.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_ll_fmc.h)(0x66961AEF)
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_rcc_ex.c)(0x66961AEF)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/stm32h7xx_hal_rcc_ex.o -MD)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x66961AEF)
+I (..\CM7\Core\Inc\stm32h7xx_hal_conf.h)(0x66961E54)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_def.h)(0x66961AEF)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h747xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Include\core_cm7.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\mpu_armv7.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\system_stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x66961AEF)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\math.h)(0x63883AF8)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_mdma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_exti.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_cortex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_hsem.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_qspi.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_sdram.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_ll_fmc.h)(0x66961AEF)
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash.c)(0x66961AEF)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/stm32h7xx_hal_flash.o -MD)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x66961AEF)
+I (..\CM7\Core\Inc\stm32h7xx_hal_conf.h)(0x66961E54)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_def.h)(0x66961AEF)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h747xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Include\core_cm7.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\mpu_armv7.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\system_stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x66961AEF)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\math.h)(0x63883AF8)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_mdma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_exti.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_cortex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_hsem.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_qspi.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_sdram.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_ll_fmc.h)(0x66961AEF)
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash_ex.c)(0x66961AEF)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/stm32h7xx_hal_flash_ex.o -MD)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x66961AEF)
+I (..\CM7\Core\Inc\stm32h7xx_hal_conf.h)(0x66961E54)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_def.h)(0x66961AEF)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h747xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Include\core_cm7.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\mpu_armv7.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\system_stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x66961AEF)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\math.h)(0x63883AF8)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_mdma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_exti.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_cortex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_hsem.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_qspi.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_sdram.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_ll_fmc.h)(0x66961AEF)
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_gpio.c)(0x66961AEF)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/stm32h7xx_hal_gpio.o -MD)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x66961AEF)
+I (..\CM7\Core\Inc\stm32h7xx_hal_conf.h)(0x66961E54)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_def.h)(0x66961AEF)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h747xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Include\core_cm7.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\mpu_armv7.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\system_stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x66961AEF)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\math.h)(0x63883AF8)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_mdma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_exti.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_cortex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_hsem.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_qspi.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_sdram.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_ll_fmc.h)(0x66961AEF)
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_hsem.c)(0x66961AEF)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/stm32h7xx_hal_hsem.o -MD)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x66961AEF)
+I (..\CM7\Core\Inc\stm32h7xx_hal_conf.h)(0x66961E54)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_def.h)(0x66961AEF)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h747xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Include\core_cm7.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\mpu_armv7.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\system_stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x66961AEF)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\math.h)(0x63883AF8)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_mdma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_exti.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_cortex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_hsem.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_qspi.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_sdram.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_ll_fmc.h)(0x66961AEF)
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma.c)(0x66961AEF)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/stm32h7xx_hal_dma.o -MD)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x66961AEF)
+I (..\CM7\Core\Inc\stm32h7xx_hal_conf.h)(0x66961E54)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_def.h)(0x66961AEF)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h747xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Include\core_cm7.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\mpu_armv7.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\system_stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x66961AEF)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\math.h)(0x63883AF8)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_mdma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_exti.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_cortex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_hsem.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_qspi.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_sdram.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_ll_fmc.h)(0x66961AEF)
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma_ex.c)(0x66961AEF)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/stm32h7xx_hal_dma_ex.o -MD)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x66961AEF)
+I (..\CM7\Core\Inc\stm32h7xx_hal_conf.h)(0x66961E54)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_def.h)(0x66961AEF)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h747xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Include\core_cm7.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\mpu_armv7.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\system_stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x66961AEF)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\math.h)(0x63883AF8)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_mdma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_exti.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_cortex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_hsem.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_qspi.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_sdram.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_ll_fmc.h)(0x66961AEF)
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_mdma.c)(0x66961AEF)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/stm32h7xx_hal_mdma.o -MD)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x66961AEF)
+I (..\CM7\Core\Inc\stm32h7xx_hal_conf.h)(0x66961E54)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_def.h)(0x66961AEF)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h747xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Include\core_cm7.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\mpu_armv7.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\system_stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x66961AEF)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\math.h)(0x63883AF8)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_mdma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_exti.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_cortex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_hsem.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_qspi.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_sdram.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_ll_fmc.h)(0x66961AEF)
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_pwr.c)(0x66961AEF)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/stm32h7xx_hal_pwr.o -MD)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x66961AEF)
+I (..\CM7\Core\Inc\stm32h7xx_hal_conf.h)(0x66961E54)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_def.h)(0x66961AEF)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h747xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Include\core_cm7.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\mpu_armv7.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\system_stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x66961AEF)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\math.h)(0x63883AF8)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_mdma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_exti.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_cortex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_hsem.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_qspi.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_sdram.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_ll_fmc.h)(0x66961AEF)
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_pwr_ex.c)(0x66961AEF)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/stm32h7xx_hal_pwr_ex.o -MD)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x66961AEF)
+I (..\CM7\Core\Inc\stm32h7xx_hal_conf.h)(0x66961E54)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_def.h)(0x66961AEF)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h747xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Include\core_cm7.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\mpu_armv7.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\system_stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x66961AEF)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\math.h)(0x63883AF8)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_mdma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_exti.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_cortex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_hsem.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_qspi.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_sdram.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_ll_fmc.h)(0x66961AEF)
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal.c)(0x66961AEF)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/stm32h7xx_hal.o -MD)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x66961AEF)
+I (..\CM7\Core\Inc\stm32h7xx_hal_conf.h)(0x66961E54)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_def.h)(0x66961AEF)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h747xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Include\core_cm7.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\mpu_armv7.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\system_stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x66961AEF)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\math.h)(0x63883AF8)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_mdma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_exti.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_cortex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_hsem.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_qspi.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_sdram.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_ll_fmc.h)(0x66961AEF)
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_i2c.c)(0x66961AEF)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/stm32h7xx_hal_i2c.o -MD)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x66961AEF)
+I (..\CM7\Core\Inc\stm32h7xx_hal_conf.h)(0x66961E54)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_def.h)(0x66961AEF)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h747xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Include\core_cm7.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\mpu_armv7.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\system_stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x66961AEF)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\math.h)(0x63883AF8)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_mdma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_exti.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_cortex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_hsem.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_qspi.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_sdram.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_ll_fmc.h)(0x66961AEF)
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_i2c_ex.c)(0x66961AEF)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/stm32h7xx_hal_i2c_ex.o -MD)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x66961AEF)
+I (..\CM7\Core\Inc\stm32h7xx_hal_conf.h)(0x66961E54)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_def.h)(0x66961AEF)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h747xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Include\core_cm7.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\mpu_armv7.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\system_stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x66961AEF)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\math.h)(0x63883AF8)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_mdma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_exti.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_cortex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_hsem.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_qspi.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_sdram.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_ll_fmc.h)(0x66961AEF)
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_exti.c)(0x66961AEF)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/stm32h7xx_hal_exti.o -MD)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x66961AEF)
+I (..\CM7\Core\Inc\stm32h7xx_hal_conf.h)(0x66961E54)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_def.h)(0x66961AEF)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h747xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Include\core_cm7.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\mpu_armv7.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\system_stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x66961AEF)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\math.h)(0x63883AF8)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_mdma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_exti.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_cortex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_hsem.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_qspi.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_sdram.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_ll_fmc.h)(0x66961AEF)
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_tim.c)(0x66961AEF)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/stm32h7xx_hal_tim.o -MD)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x66961AEF)
+I (..\CM7\Core\Inc\stm32h7xx_hal_conf.h)(0x66961E54)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_def.h)(0x66961AEF)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h747xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Include\core_cm7.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\mpu_armv7.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\system_stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x66961AEF)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\math.h)(0x63883AF8)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_mdma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_exti.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_cortex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_hsem.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_qspi.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_sdram.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_ll_fmc.h)(0x66961AEF)
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_tim_ex.c)(0x66961AEF)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/stm32h7xx_hal_tim_ex.o -MD)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x66961AEF)
+I (..\CM7\Core\Inc\stm32h7xx_hal_conf.h)(0x66961E54)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_def.h)(0x66961AEF)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h747xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Include\core_cm7.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\mpu_armv7.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\system_stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x66961AEF)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\math.h)(0x63883AF8)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_mdma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_exti.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_cortex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_hsem.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_qspi.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_sdram.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_ll_fmc.h)(0x66961AEF)
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_adc.c)(0x66961AEF)()
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_adc_ex.c)(0x66961AEF)()
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_eth.c)(0x66961AEF)()
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_eth_ex.c)(0x66961AEF)()
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_cec.c)(0x66961AEF)()
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_rtc.c)(0x66961AEF)()
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_rtc_ex.c)(0x66961AEF)()
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_sai.c)(0x66961AEF)()
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_sai_ex.c)(0x66961AEF)()
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_ll_sdmmc.c)(0x66961AEF)()
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_ll_delayblock.c)(0x66961AEF)()
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_sd.c)(0x66961AEF)()
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_sd_ex.c)(0x66961AEF)()
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spdifrx.c)(0x66961AEF)()
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c)(0x66961AEF)()
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi_ex.c)(0x66961AEF)()
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart.c)(0x66961AEF)()
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart_ex.c)(0x66961AEF)()
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_pcd.c)(0x66961AEF)()
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_pcd_ex.c)(0x66961AEF)()
+F (../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_ll_usb.c)(0x66961AEF)()
+F (../Drivers/BSP/STM32H747I-DISCO/stm32h747i_discovery_qspi.c)(0x66961AEE)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/stm32h747i_discovery_qspi.o -MD)
+I (..\Drivers\BSP\STM32H747I-DISCO\stm32h747i_discovery_qspi.h)(0x66961AEE)
+I (..\Drivers\BSP\STM32H747I-DISCO\stm32h747i_discovery_conf.h)(0x66961E4D)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x66961AEF)
+I (..\CM7\Core\Inc\stm32h7xx_hal_conf.h)(0x66961E54)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_def.h)(0x66961AEF)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h747xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Include\core_cm7.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\mpu_armv7.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\system_stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x66961AEF)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\math.h)(0x63883AF8)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_mdma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_exti.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_cortex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_hsem.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_qspi.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_sdram.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_ll_fmc.h)(0x66961AEF)
+I (..\Drivers\BSP\STM32H747I-DISCO\stm32h747i_discovery_errno.h)(0x66961AEE)
+I (..\Drivers\BSP\STM32H747I-DISCO\..\Components\mt25tl01g\mt25tl01g.h)(0x66961A75)
+I (..\Drivers\BSP\Components\mt25tl01g\mt25tl01g_conf.h)(0x66961E4D)
+F (../Drivers/BSP/STM32H747I-DISCO/stm32h747i_discovery_sdram.c)(0x66961AEE)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/stm32h747i_discovery_sdram.o -MD)
+I (..\Drivers\BSP\STM32H747I-DISCO\stm32h747i_discovery_sdram.h)(0x66961AEE)
+I (..\Drivers\BSP\STM32H747I-DISCO\stm32h747i_discovery_conf.h)(0x66961E4D)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x66961AEF)
+I (..\CM7\Core\Inc\stm32h7xx_hal_conf.h)(0x66961E54)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_def.h)(0x66961AEF)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h747xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Include\core_cm7.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\mpu_armv7.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\system_stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x66961AEF)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\math.h)(0x63883AF8)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_mdma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_exti.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_cortex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_hsem.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_qspi.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_sdram.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_ll_fmc.h)(0x66961AEF)
+I (..\Drivers\BSP\STM32H747I-DISCO\stm32h747i_discovery_errno.h)(0x66961AEE)
+I (..\Drivers\BSP\STM32H747I-DISCO\..\Components\is42s32800j\is42s32800j.h)(0x66961A75)
+I (..\Drivers\BSP\Components\is42s32800j\is42s32800j_conf.h)(0x66961E4D)
+F (../Drivers/BSP/Components/is42s32800j/is42s32800j.c)(0x66961A75)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/is42s32800j.o -MD)
+I (..\Drivers\BSP\Components\is42s32800j\is42s32800j.h)(0x66961A75)
+I (..\Drivers\BSP\Components\is42s32800j\is42s32800j_conf.h)(0x66961E4D)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x66961AEF)
+I (..\CM7\Core\Inc\stm32h7xx_hal_conf.h)(0x66961E54)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_def.h)(0x66961AEF)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h747xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Include\core_cm7.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\mpu_armv7.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\system_stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x66961AEF)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\math.h)(0x63883AF8)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_mdma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_exti.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_cortex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_hsem.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_qspi.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_sdram.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_ll_fmc.h)(0x66961AEF)
+F (../Drivers/BSP/Components/mt25tl01g/mt25tl01g.c)(0x66961A75)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/mt25tl01g.o -MD)
+I (..\Drivers\BSP\Components\mt25tl01g\mt25tl01g.h)(0x66961A75)
+I (..\Drivers\BSP\Components\mt25tl01g\mt25tl01g_conf.h)(0x66961E4D)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h747xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Include\core_cm7.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\mpu_armv7.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\system_stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x66961AEF)
+I (..\CM7\Core\Inc\stm32h7xx_hal_conf.h)(0x66961E54)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_def.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x66961AEF)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\math.h)(0x63883AF8)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_mdma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_exti.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_cortex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_hsem.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_qspi.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_sdram.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_ll_fmc.h)(0x66961AEF)
+F (../Common/Src/system_stm32h7xx_dualcore_boot_cm4_cm7.c)(0x66961AEF)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O3 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../CM7/Core/Inc -I ../Drivers/BSP/STM32H747I-DISCO -I ../Drivers/BSP/Components/is42s32800j -I ../Middlewares/ST/AI/Inc -I ../Drivers/BSP/Components/mt25tl01g -I ../CM7/X-CUBE-AI/App -I ../Drivers/STM32H7xx_HAL_Driver/Inc -I ../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I ../Drivers/CMSIS/Include-I./RTE/_ai_project_CM7-IC:/Users/82104/AppData/Local/Arm/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include-IC:/Users/82104/AppData/Local/Arm/Packs/Keil/STM32H7xx_DFP/3.1.1/Drivers/CMSIS/Device/ST/STM32H7xx/Include-D__UVISION_VERSION="538" -D_RTE_ -DCORE_CM7 -DSTM32H747xx -D_RTE_ -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx-o ai_project_cm7/system_stm32h7xx_dualcore_boot_cm4_cm7.o -MD)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\stm32h747xx.h)(0x66961AEE)
+I (..\Drivers\CMSIS\Include\core_cm7.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\cmsis_version.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_compiler.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Include\cmsis_armclang.h)(0x66961A7A)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x63883AF8)
+I (..\Drivers\CMSIS\Include\mpu_armv7.h)(0x66961A7A)
+I (..\Drivers\CMSIS\Device\ST\STM32H7xx\Include\system_stm32h7xx.h)(0x66961AEE)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal.h)(0x66961AEF)
+I (..\CM7\Core\Inc\stm32h7xx_hal_conf.h)(0x66961E54)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_def.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h)(0x66961AEF)
+I (C:\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x63883AF8)
+I (C:\Keil_v5\ARM\ARMCLANG\include\math.h)(0x63883AF8)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_rcc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_gpio_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_dma_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_mdma.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_exti.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_cortex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_crc_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_flash_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_hsem.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_i2c_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_pwr_ex.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_qspi.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_hal_sdram.h)(0x66961AEF)
+I (..\Drivers\STM32H7xx_HAL_Driver\Inc\stm32h7xx_ll_fmc.h)(0x66961AEF)
